@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Roofing-Corp-of-America/.github/security/advisories/new
+    about: Do not open a public issue for security problems. Report privately — see SECURITY.md.
+  - name: Internal IT / question
+    url: https://github.com/Roofing-Corp-of-America
+    about: For general questions, reach the team through the usual internal channels rather than a repo issue.

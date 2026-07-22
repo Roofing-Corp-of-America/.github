@@ -1,0 +1,54 @@
+name: Bug report
+description: Report something that is broken or behaving unexpectedly
+title: "fix: <short description>"
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. Please do **not** include secrets, credentials, or customer PII.
+        For security vulnerabilities, do not open an issue — see SECURITY.md.
+  - type: input
+    id: repo-area
+    attributes:
+      label: Affected repo / area
+      placeholder: e.g. rca-nexthail / worker
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and the impact.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Branch/commit, environment (dev/staging/prod), browser/OS if relevant.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant logs or attach screenshots. Redact sensitive values.
+    validations:
+      required: false
